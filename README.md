@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# JSON Compare (Next.js Version)
 
-## Getting Started
+Modern JSON comparison tool built with Next.js, Framer Motion, and Monaco Editor.
 
-First, run the development server:
+## 🚀 Getting Started
+
+### Prerequisites
+- Docker & Docker Compose (Recommended if Node.js is not installed locally)
+- OR Node.js 18+
+
+### Running with Docker (Recommended)
+If you don't have Node.js installed, you can use the provided Docker configuration.
+
+1.  **Start Docker Desktop** on your machine.
+2.  Run the following command in the project root:
+    ```bash
+    docker-compose up --build
+    ```
+3.  Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### Local Development
+If you have Node.js installed:
 
 ```bash
+# Install dependencies
+npm install
+
+# Run dev server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ☁️ Deployment
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Vercel
+This project is fully compatible with Vercel. 
+1. Push your changes to GitHub (Current version is already pushed to `main`).
+2. Link the repository in the Vercel dashboard.
+3. Vercel will automatically detect Next.js and deploy the site.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🛠️ Tech Stack
+- **Framework**: [Next.js](https://nextjs.org) (App Router)
+- **Styling**: Tailwind CSS
+- **Editor**: Monaco Editor (@monaco-editor/react)
+- **Animations**: Framer Motion
+- **Containerization**: Docker
